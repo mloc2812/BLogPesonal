@@ -26,7 +26,7 @@ export const addCategory = async (req, res) => {
 export const getAllCategory = async (req, res) => {
     try{
         const category = await Category.find();
-        res.status(200).json({category});
+        res.status(200).json(category);
     }catch(err){
         res.status(500).json({error: err});
     }

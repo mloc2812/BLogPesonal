@@ -56,7 +56,11 @@ export const login = async (req, res) => {
     // Trả về kết quả, thông tin người dùng và token
     res.status(200).json({
       message: "Đăng nhập thành công!",
-      result: { email: user.email, role: user.role },  // Trả về thông tin người dùng và role
+      result: { 
+        _id: user._id,
+        email: user.email, 
+        role: user.role 
+      },  // Trả về thông tin người dùng và role
       token
     });
 
